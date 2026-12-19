@@ -1,0 +1,19 @@
+# baseline (~/dev/CLAUDE.md)
+.env
+.env.*
+*.env
+!.env.example
+!*.example.env
+secrets*
+!secrets.example*
+*.token
+*.pem
+*.key
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.claude/settings.local.json
