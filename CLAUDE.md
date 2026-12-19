@@ -59,3 +59,11 @@ Calendar activity colors: `--cal-indoor`, `--cal-harden`, `--cal-transplant`, `-
 Zone 5b/6a, Greenfield MA. Last frost: May 10. First frost: Oct 5.
 
 Five spaces: Left Bed (rows A–E, 400″ E-W), Right Bed (rows A–G, 368″ E-W + blueberry hedge + squash strip), Middle Bed (berry patch), Unfenced (winter squash), Grow Bags (11 × 10-gal).
+
+## Git
+
+- Default branch: `main`. Full rules: `~/dev/CLAUDE.md`.
+- Every change goes on a branch and through a PR. Squash-merge.
+- Commit messages and PR titles use Conventional Commits (`feat:`, `fix:`, `docs:`, `refactor:`, `chore:` …). Claude's commits end with `Co-Authored-By: Claude <model> <noreply@anthropic.com>`.
+- The repo is public. Merging to `main` publishes the GitHub Pages site. Ask Hannah before merging.
+- Never invent gardening rationale for commit messages or PR descriptions.
